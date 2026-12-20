@@ -62,7 +62,7 @@ ThetaHacks I           -  [Check out!](https://thetahacks.tech/)<br/>
 
 <br/>
 
-<a href="https://t.me/Dave_bhandari">
+<a href="www.linkedin.com/in/david-salgado-a152b1238">
   <img align="left" alt="Dave's Telegram" width="22px" src="https://web.telegram.org/img/logo_share.png" />
 </a>
 
