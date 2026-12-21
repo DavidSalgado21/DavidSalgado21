@@ -79,8 +79,8 @@ Languages and Tools🛠:
   <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=DavidSalgado21&repo=Bus_App&theme=tokyonight" />
 </a>
 
-<a href="https://github.com/DavidSalgado21/weght_Calulator">
- <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=DavidSalgado21&repo=weght_Calulator&theme=tokyonight" />
+<a href="https://github.com/DavidSalgado21/weight_Calculator">
+ <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=DavidSalgado21&repo=weight_Calculator&theme=tokyonight" />
 </a>
 
 <a href="https://github.com/DavidSalgado21/datos-gov">
