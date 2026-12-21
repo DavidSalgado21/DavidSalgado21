@@ -12,8 +12,7 @@ I am interested in Android Developer, IA, Data Analist to grow my knowledge in t
 - 👯 I’m looking to collaborate with Android Developers.
 - 💬 Ask me about Full Stack and Android Development.
 - ⚡ Fun fact: I 💖 to code 24x7.
-- 🎢 Profile Visitors Count:  
-![](https://visitor-badge.glitch.me/badge?page_id=Davekibh.Davekibh)
+
 
 <br/>
 
