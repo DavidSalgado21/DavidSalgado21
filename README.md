@@ -1,4 +1,4 @@
-[![ProfileBanner](https://github.com/Davekibh/Davekibh/blob/main/Images/Banner%20Image.png)](https://Davekibh.github.io)
+![ProfileBanner](https://github.com/DavidSalgado21/DavidSalgado21/blob/main/banner_DS.jpeg)
 
 ### About me🧑:
 I am System Engineering and a Certified Android Developer. <br/>
