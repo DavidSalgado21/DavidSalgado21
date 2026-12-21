@@ -46,7 +46,7 @@ Languages and Tools🛠:
 <br/>
 
 
-<a href="https://t.me/Dave_bhandari">
+<a href="www.linkedin.com/in/david-salgado-a152b1238">
   <img align="left" alt="Dave's Telegram" width="22px" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Linkedin-logo-blue-In-square-40px.svg/960px-Linkedin-logo-blue-In-square-40px.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" />
 </a>
 
@@ -62,12 +62,12 @@ Languages and Tools🛠:
 
 ### Github Activity ✔:
 
-<a href="https://github.com/Davekibh">
-  <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Davekibh&theme=tokyonight" />
+<a href="https://github.com/DavidSalgado21">
+  <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DavidSalgado21&theme=tokyonight" />
   </a>
 
-<a href="https://github.com/Davekibh">
- <img align="center" src="https://github-readme-stats.vercel.app/api?username=Davekibh&show_icons=true&theme=tokyonight&line_height=27" alt="Dave's github stats"/>
+<a href="https://github.com/DavidSalgado21">
+ <img align="center" src="https://github-readme-stats.vercel.app/api?username=DavidSalgado21&show_icons=true&theme=tokyonight&line_height=27" alt="Github stats"/>
 </a>
 
 <br/>
